@@ -1,6 +1,5 @@
-
-/********************************************************************************
-* WEB422 – Assignment 02
+/*********************************************************************************
+* WEB422 – Assignment 3
 *
 * I declare that this assignment is my own work in accordance with Seneca's
 * Academic Integrity Policy:
@@ -9,10 +8,11 @@
 *
 * Name: Gourav
 * Student ID: 112278247
-* Date: November 6, 2026
+* Date: December 2, 2026
+*
+* Vercel App (Deployed) Link: https://web-422-a3-books-v2.vercel.app/login
 *
 ********************************************************************************/
-
 
 
 import { useForm } from "react-hook-form";
